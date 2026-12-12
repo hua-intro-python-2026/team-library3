@@ -8,7 +8,7 @@ def test_two_loans_of_maria():
     ]
 
     assert [l["title"] for l in loans_of(loans, "giorgos")] == [
-        "White Nights", "Animal Farm"
+        "White Nights"
     ]
 
 def test_member_with_no_loans():

@@ -1,6 +1,6 @@
 from app.filters import loans_of
 
-def test_two_loans_of_maria():
+def test_two_loans_of_giorgos():
     loans = [
         {"title": "White Nights", "member": "giorgos", "days_kept": 15},
         {"title": "Metamorphosis", "member": "charis", "days_kept": 5},
